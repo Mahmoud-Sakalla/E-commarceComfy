@@ -1,0 +1,14 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  padding-left: 15px ;
+  padding-right: 15px;
+  margin: auto;
+  max-width: 1300px ;
+}
+:root{
+  --main-color :#c7ab62;
+}

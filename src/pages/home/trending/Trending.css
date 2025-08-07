@@ -1,0 +1,129 @@
+.trending{
+    padding: 60px;
+}
+.trending h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.trending .container.slaid{
+    display: flex;
+    justify-content: space-evenly;
+}
+/* *********** */
+.trending .container.types{
+    margin: 30px auto;
+}
+.trending .container.types .box-parent{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+.trending .container.types .box-parent .box-child{
+    width: 49%;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+.trending .container.types .box-parent .box-child img {
+    width: 100% ;
+    height: 100%;
+    transition: 0.7s;
+}
+.trending .container.types .box-parent .box-child:hover img {
+    transform: scale(1.2);
+}
+.trending .container.types .box-parent .box-child .box-text {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+}
+.trending .container.types .box-parent .box-child .box-text p:nth-child(1) {
+    color: var(--main-color);
+
+}
+.trending .container.types .box-parent .box-child .box-text h4 {
+    margin: 20px 0;
+    font-size: 30px;
+    font-weight: normal;
+}
+.trending .container.types .box-parent .box-child .box-text p a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size:14px;
+}
+.trending .container.types .box-parent .chairs{
+    height: 730px ;
+    width: 370px;
+    position: relative;
+}
+.trending .container.types .box-parent .chairs img{
+    height: 100%;
+    width: 100%;
+}
+.trending .container.types .box-parent .products-others{
+    width: calc(100% - 400px);
+}
+.trending .container.types .box-parent .products-others .box-oneInOther{
+    margin-bottom: 30px;
+}
+.trending .container.types .box-parent .products-others .box-oneInOther ,
+.trending .container.types .box-parent .products-others .box-twoInOther {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.trending .container.types .box-parent .products-others .box-oneInOther div ,
+.trending .container.types .box-parent .products-others .box-twoInOther div {
+    height: 350px;
+    position: relative;
+}
+.trending .container.types .box-parent .products-others .box-oneInOther div:nth-child(2){
+    width: 60%;
+    margin-left: 30px;
+}
+.trending .container.types .box-parent .products-others .box-oneInOther div img , 
+.trending .container.types .box-parent .products-others .box-twoInOther div img {
+    width: 100%;
+    height: 100%;
+}
+.trending .container.types .box-parent .products-others .box-twoInOther div:nth-child(2) {
+    margin-left: 30px;
+}
+.trending .container.types .box-parent .products-others .box-oneInOther div p ,
+.trending .container.types .box-parent .products-others .box-twoInOther div p ,
+.trending .container.types .box-parent .chairs p{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 5;
+    background-color: var(--main-color);
+    padding: 4px 25px;
+    color: white;
+}
+.trending .container.types .box-parent .products-others .box-oneInOther div h3 ,
+.trending .container.types .box-parent .products-others .box-twoInOther div h3 ,
+.trending .container.types .box-parent .chairs h3{
+    position: absolute;
+    top: 65px;
+    left: 20px;
+    z-index: 5;
+    font-weight: normal;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
