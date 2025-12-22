@@ -31,7 +31,7 @@ function Trending() {
                             <div className='box-text'>
                                 <p>MID-SEASON</p>
                                 <h4>Eco-Friendly</h4>
-                                <p><a href=''>Show Now</a></p>
+                                <p><a href='/'>Show Now</a></p>
                             </div>
                         </div>
                         <div className='box-child'>
@@ -39,7 +39,7 @@ function Trending() {
                             <div className='box-text'>
                                 <p>TOP TRENDING</p>
                                 <h4>Outdoor</h4>
-                                <p><a href=''>Show Now</a></p>
+                                <p><a href='/'>Show Now</a></p>
                             </div>
                         </div>
                 </div>
